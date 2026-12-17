@@ -15,3 +15,6 @@ Algorithm Homework
 
 ## Homework 6
 [README 바로가기](./homework6/README.md)
+
+## Homework 7
+[README 바로가기](./homework7/README.md)
